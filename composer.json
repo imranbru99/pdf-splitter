@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "imranbru99/pdf-splitter",
     "type": "project",
-    "description": "SignalStack packages PDF Splitter as a standalone SaaS-style app: interactive tool stage, Filament command center, install walkthrough, and feature-complete README for document pipelines and export handoffs (cloud desk).",
+    "description": "SignalStack open-sources a PDF Splitter desk with better tool chrome, premium admin overview cards, WhatsApp support widget, and Laravel install notes for document pipelines and export handoffs \u2014 Ships SQLite demo seeds for PDF Splitter (studio edition).",
     "keywords": [
         "laravel",
         "filament",
